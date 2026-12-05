@@ -13,7 +13,7 @@ import NotFound from "./pages/NotFound";
 export default function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-slate-50 font-sans selection:bg-blue-100 selection:text-blue-900 flex flex-col justify-between">
+      <div className="min-h-screen bg-[#FAF9F6] text-[#111315] font-sans flex flex-col justify-between relative">
         <ScrollToTop />
         <Navbar />
         <main className="flex-grow">
